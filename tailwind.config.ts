@@ -65,6 +65,9 @@ export default {
           border: 'hsl(var(--sidebar-border))',
           ring: 'hsl(var(--sidebar-ring))',
         },
+        'pot-needs': 'hsl(var(--pot-needs))',
+        'pot-wants': 'hsl(var(--pot-wants))',
+        'pot-future': 'hsl(var(--pot-future))',
       },
       borderRadius: {
         lg: 'var(--radius)',
