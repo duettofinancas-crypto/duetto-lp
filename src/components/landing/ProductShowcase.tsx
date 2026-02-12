@@ -2,12 +2,9 @@
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Eye, Target, BarChart2 } from 'lucide-react';
 import { motion } from 'framer-motion';
-import Image from 'next/image';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
+import { AnimatedProgressBars } from './AnimatedProgressBars';
 
 export function ProductShowcase() {
-  const mockupImage = PlaceHolderImages.find(p => p.id === 'duetto-mockup')!;
-
   const features = [
     {
       icon: <Eye className="h-8 w-8 text-primary" />,
@@ -49,7 +46,7 @@ export function ProductShowcase() {
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: index * 0.2 }}
             >
-              <Card className="text-center shadow-lg border-transparent hover:border-primary transition-all hover:shadow-primary/10">
+              <Card className="text-center shadow-lg border-transparent hover:border-primary transition-all hover:shadow-primary/10 h-full">
                 <CardHeader>
                   <div className="mx-auto flex items-center justify-center h-16 w-16 rounded-full bg-primary/10">
                     {feature.icon}
@@ -63,17 +60,9 @@ export function ProductShowcase() {
             </motion.div>
           ))}
         </div>
-        <div className="flex justify-center mt-16">
-            <div className="relative w-full max-w-4xl h-[300px] sm:h-[500px] lg:h-[600px]">
-              <Image
-                src={mockupImage.imageUrl}
-                alt={mockupImage.description}
-                fill
-                className="object-contain drop-shadow-2xl rounded-lg"
-                data-ai-hint={mockupImage.imageHint.replace('phone app', 'dashboard finance')}
-              />
-            </div>
-          </div>
+        <div className="flex justify-center mt-16 sm:mt-24">
+            <AnimatedProgressBars />
+        </div>
       </div>
     </motion.section>
   );
