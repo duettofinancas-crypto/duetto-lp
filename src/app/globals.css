@@ -13,7 +13,7 @@
     --popover: 0 0% 100%;
     --popover-foreground: 256 30% 10%;
 
-    --primary: 278 90% 59%; /* #820AD1 */
+    --primary: 278 70% 60%; /* #a24de6 */
     --primary-foreground: 0 0% 100%;
 
     --secondary: 240 5% 96%;
@@ -30,7 +30,7 @@
 
     --border: 240 6% 90%;
     --input: 240 6% 90%;
-    --ring: 278 90% 59%;
+    --ring: 278 70% 60%;
 
     --radius: 0.5rem;
 
@@ -47,7 +47,7 @@
     --popover: 278 30% 5%;
     --popover-foreground: 0 0% 98%;
 
-    --primary: 278 90% 59%;
+    --primary: 278 70% 60%;
     --primary-foreground: 0 0% 100%;
 
     --secondary: 278 30% 15%;
@@ -64,7 +64,7 @@
 
     --border: 278 30% 15%;
     --input: 278 30% 15%;
-    --ring: 278 90% 59%;
+    --ring: 278 70% 60%;
     
     --background-dark: 278 30% 5%;
   }

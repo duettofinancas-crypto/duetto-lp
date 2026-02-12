@@ -32,7 +32,7 @@ export function Pricing() {
         >
             <Card className="mt-12 bg-white/5 border-primary/50 text-left max-w-md mx-auto shadow-2xl shadow-primary/10">
                 <CardHeader>
-                    <CardTitle className="text-2xl font-bold text-accent">Acesso Vitalício Duetto</CardTitle>
+                    <CardTitle className="text-2xl font-bold text-white">Acesso Vitalício Duetto</CardTitle>
                     <CardDescription className="text-primary-foreground/70 pt-2">
                         Pague uma vez, use para sempre. Inclui todas as futuras atualizações.
                     </CardDescription>
@@ -42,7 +42,7 @@ export function Pricing() {
                         <span className="text-5xl font-extrabold text-white">R$19,90</span>
                         <span className="text-lg text-primary-foreground/60"> / pagamento único</span>
                     </div>
-                    <Button asChild size="lg" className="w-full bg-accent hover:bg-accent/90 text-accent-foreground font-bold text-lg px-8 py-7 rounded-lg shadow-lg shadow-accent/20 transform hover:scale-105 transition-transform h-auto">
+                    <Button asChild size="lg" className="w-full bg-white hover:bg-white/90 text-primary font-bold text-lg px-8 py-7 rounded-lg shadow-lg shadow-white/20 transform hover:scale-105 transition-transform h-auto">
                         <a href="https://pay.kirvano.com/48d8c46e-dfcb-46aa-8e38-0159772749f2" target="_blank" rel="noopener noreferrer">
                             Garantir meu acesso vitalício ao Duetto
                         </a>
