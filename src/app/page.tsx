@@ -1,10 +1,8 @@
 import { Hero } from '@/components/landing/Hero';
-import { PainPoint } from '@/components/landing/PainPoint';
-import { Solution } from '@/components/landing/Solution';
-import { SocialProof } from '@/components/landing/SocialProof';
-import { Comparison } from '@/components/landing/Comparison';
-import { Urgency } from '@/components/landing/Urgency';
-import { FinalCta } from '@/components/landing/FinalCta';
+import { Wound } from '@/components/landing/Wound';
+import { LogicalSolution } from '@/components/landing/LogicalSolution';
+import { ProductShowcase } from '@/components/landing/ProductShowcase';
+import { Pricing } from '@/components/landing/Pricing';
 import { Faq } from '@/components/landing/Faq';
 import { Footer } from '@/components/landing/Footer';
 
@@ -13,12 +11,10 @@ export default function Home() {
     <div className="flex flex-col">
       <Hero />
       <main>
-        <PainPoint />
-        <Solution />
-        <SocialProof />
-        <Comparison />
-        <Urgency />
-        <FinalCta />
+        <Wound />
+        <LogicalSolution />
+        <ProductShowcase />
+        <Pricing />
         <Faq />
       </main>
       <Footer />

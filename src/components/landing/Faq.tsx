@@ -1,19 +1,21 @@
+'use client';
 import {
   Accordion,
   AccordionContent,
   AccordionItem,
   AccordionTrigger,
 } from '@/components/ui/accordion';
+import { motion } from 'framer-motion';
 
 export function Faq() {
   const faqs = [
     {
-      question: "Precisa estar em um relacionamento?",
-      answer: "Não. Dá pra usar sozinho. Mas a mágica acontece a dois. 💜"
+      question: "Não tenho tempo",
+      answer: "O Duetto foi feito para ser preenchido em 5 minutos semanais."
     },
     {
-      question: "É app mesmo? Onde baixo?",
-      answer: "É um PWA. Você salva na tela inicial do celular e ele funciona como app nativo. Sem ocupar espaço."
+      question: "Sou ruim com planilhas",
+      answer: "A interface é intuitiva, como um app, não como o Excel chato."
     },
     {
       question: "Meus dados estão seguros?",
@@ -26,22 +28,28 @@ export function Faq() {
   ];
 
   return (
-    <section className="py-16 sm:py-24 bg-background">
+    <motion.section 
+      initial={{ opacity: 0, y: 50 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: 0.3 }}
+      transition={{ duration: 0.8 }}
+      className="py-16 sm:py-24 bg-background"
+    >
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
         <h2 className="text-3xl sm:text-4xl font-bold text-center mb-12 text-foreground">
-          Perguntas Frequentes
+          Ainda tem dúvidas?
         </h2>
-        <Accordion type="single" collapsible className="w-full bg-white p-4 rounded-lg shadow-md">
+        <Accordion type="single" collapsible className="w-full">
           {faqs.map((faq, index) => (
-            <AccordionItem value={`item-${index}`} key={index}>
-              <AccordionTrigger className="text-lg font-semibold text-left">{faq.question}</AccordionTrigger>
-              <AccordionContent className="text-base text-muted-foreground">
+            <AccordionItem value={`item-${index}`} key={index} className="bg-white p-2 rounded-lg mb-4 shadow-sm">
+              <AccordionTrigger className="text-lg font-semibold text-left hover:no-underline px-4">{faq.question}</AccordionTrigger>
+              <AccordionContent className="text-base text-muted-foreground px-4">
                 {faq.answer}
               </AccordionContent>
             </AccordionItem>
           ))}
         </Accordion>
       </div>
-    </section>
+    </motion.section>
   );
 }
