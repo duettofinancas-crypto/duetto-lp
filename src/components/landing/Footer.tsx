@@ -18,7 +18,7 @@ export function Footer() {
               <Mail className="h-5 w-5" />
               duettofinancas@gmail.com
             </a>
-            <a href="#" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-accent transition-colors">
+            <a href="https://www.instagram.com/duettofinancas" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-accent transition-colors">
               <Instagram className="h-5 w-5" />
               @duettofinancas
             </a>
