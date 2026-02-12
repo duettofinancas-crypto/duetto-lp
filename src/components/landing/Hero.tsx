@@ -24,7 +24,7 @@ export function Hero() {
               90% dos brasileiros nunca aprenderam a cuidar do próprio dinheiro. O resultado? Ansiedade, brigas e futuro incerto. O Duetto não é apenas uma ferramenta, é o seu grito de liberdade contra o caos financeiro.
             </p>
             <div className="mt-10">
-              <Button asChild size="lg" className="bg-white hover:bg-white/90 text-primary font-bold text-lg px-10 py-7 rounded-lg shadow-lg shadow-white/20 transform hover:scale-105 transition-transform h-auto">
+              <Button asChild size="lg" className="bg-white hover:bg-white/90 text-primary font-bold text-lg px-6 sm:px-10 py-6 rounded-lg shadow-lg shadow-white/20 transform hover:scale-105 transition-transform h-auto whitespace-normal text-center">
                 <a href="#pricing">
                   Quero quebrar o ciclo agora
                 </a>

@@ -42,7 +42,7 @@ export function Pricing() {
                         <span className="text-5xl font-extrabold text-white">R$19,90</span>
                         <span className="text-lg text-primary-foreground/60"> / pagamento único</span>
                     </div>
-                    <Button asChild size="lg" className="w-full bg-white hover:bg-white/90 text-primary font-bold text-lg px-8 py-7 rounded-lg shadow-lg shadow-white/20 transform hover:scale-105 transition-transform h-auto">
+                    <Button asChild size="lg" className="w-full bg-white hover:bg-white/90 text-primary font-bold text-lg px-6 sm:px-8 py-6 rounded-lg shadow-lg shadow-white/20 transform hover:scale-105 transition-transform h-auto whitespace-normal text-center">
                         <a href="https://pay.kirvano.com/48d8c46e-dfcb-46aa-8e38-0159772749f2" target="_blank" rel="noopener noreferrer">
                             Garantir meu acesso vitalício ao Duetto
                         </a>
