@@ -54,6 +54,6 @@ export function Pricing() {
             </Card>
         </motion.div>
       </div>
-    </section>
+    </motion.section>
   );
 }
